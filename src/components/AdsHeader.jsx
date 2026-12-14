@@ -62,23 +62,23 @@ export default function AdsHeader({ variant = "home" }) {
   const closeMenu = () => setMenuOpen(false);
 
   return (
-    <header className="ads-header">
-      <a className="ads-brand" href="#certificate" onClick={openCertModal} title="Click to view Google Ads Search Certificate" aria-label="Yash Google Ads Expert - View Certificate">
+    <header className="yd-header">
+      <a className="yd-brand" href="#certificate" onClick={openCertModal} title="Click to view Google Ads Search Certificate" aria-label="Yash Google Ads Expert - View Certificate">
         <img src="/clients/logo (2).jpeg" alt="Yash Deliwala Google Ads Expert logo" decoding="async" width="40" height="40" />
         <span>Yash Google Ads Expert</span>
       </a>
 
-      <nav className="ads-nav" aria-label="Primary navigation">
+      <nav className="yd-nav" aria-label="Primary navigation">
         {links.map((link) => (
           <a href={link.href} key={link.href}>
             {link.label}
           </a>
         ))}
-        <div className="ads-nav-dropdown">
+        <div className="yd-nav-dropdown">
           <button type="button" aria-haspopup="true">
             Pages <FaChevronDown />
           </button>
-          <div className="ads-nav-dropdown__menu">
+          <div className="yd-nav-dropdown__menu">
             {pageLinks.map((item) => (
               <a href={item.href} key={item.href}>
                 {item.label}
@@ -89,7 +89,7 @@ export default function AdsHeader({ variant = "home" }) {
       </nav>
 
       <a
-        className="ads-header-youtube"
+        className="yd-header-youtube"
         href="https://www.youtube.com/@yashgoogleads/shorts"
         target="_blank"
         rel="noopener noreferrer"
@@ -115,7 +115,7 @@ export default function AdsHeader({ variant = "home" }) {
       </a>
 
       <a
-        className="ads-header-call"
+        className="yd-header-call"
         href={`tel:${PHONE_NUMBER}`}
         onClick={() => handleCallClick("Header Call Click")}
         suppressHydrationWarning
@@ -126,7 +126,7 @@ export default function AdsHeader({ variant = "home" }) {
 
       <button
         type="button"
-        className="ads-menu-button"
+        className="yd-menu-button"
         aria-label="Toggle navigation menu"
         onClick={() => setMenuOpen(!menuOpen)}
       >
@@ -134,10 +134,10 @@ export default function AdsHeader({ variant = "home" }) {
       </button>
 
       {menuOpen && (
-        <div className="ads-menu-layer" role="presentation" onClick={closeMenu}>
-          <aside className="ads-mobile-menu" aria-label="Mobile navigation" onClick={(event) => event.stopPropagation()}>
-            <div className="ads-mobile-menu__top">
-              <a className="ads-brand" href="#certificate" onClick={(e) => { closeMenu(); openCertModal(e); }} title="Click to view Google Ads Search Certificate">
+        <div className="yd-menu-layer" role="presentation" onClick={closeMenu}>
+          <aside className="yd-mobile-menu" aria-label="Mobile navigation" onClick={(event) => event.stopPropagation()}>
+            <div className="yd-mobile-menu__top">
+              <a className="yd-brand" href="#certificate" onClick={(e) => { closeMenu(); openCertModal(e); }} title="Click to view Google Ads Search Certificate">
                 <img src="/clients/logo (2).jpeg" alt="Yash Deliwala Google Ads Expert logo" decoding="async" width="40" height="40" />
                 <span>Yash Google Ads Expert</span>
               </a>
@@ -146,7 +146,7 @@ export default function AdsHeader({ variant = "home" }) {
               </button>
             </div>
 
-            <nav className="ads-mobile-menu__links">
+            <nav className="yd-mobile-menu__links">
               {(variant === "home" ? mobileLinks : innerLinks).map((link) => (
                 <a href={link.href} key={link.href} onClick={closeMenu}>
                   {link.label}
@@ -155,7 +155,7 @@ export default function AdsHeader({ variant = "home" }) {
             </nav>
 
             <a
-              className="ads-mobile-menu__call"
+              className="yd-mobile-menu__call"
               href={`tel:${PHONE_NUMBER}`}
               onClick={() => {
                 handleCallClick("Mobile Menu Call Click");
@@ -167,7 +167,7 @@ export default function AdsHeader({ variant = "home" }) {
             </a>
 
             <a
-              className="ads-mobile-menu__youtube"
+              className="yd-mobile-menu__youtube"
               href="https://www.youtube.com/@yashgoogleads/shorts"
               target="_blank"
               rel="noopener noreferrer"

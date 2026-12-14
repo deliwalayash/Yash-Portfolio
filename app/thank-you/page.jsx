@@ -28,7 +28,7 @@ export default function ThankYouPage() {
   };
 
   return (
-    <div className="ads-site">
+    <div className="yd-site">
       <FloatingContactButtons />
       <AdsHeader variant="inner" />
 
@@ -60,7 +60,7 @@ export default function ThankYouPage() {
                 target="_blank"
                 rel="noreferrer"
                 onClick={handleWhatsAppClick}
-                className="ads-button ads-button--whatsapp thank-you-btn thank-you-btn--whatsapp"
+                className="yd-button yd-button--whatsapp thank-you-btn thank-you-btn--whatsapp"
               >
                 <FaWhatsapp /> Chat on WhatsApp
               </a>
@@ -68,7 +68,7 @@ export default function ThankYouPage() {
               <a
                 href={`tel:${PHONE_NUMBER}`}
                 onClick={handleCallClick}
-                className="ads-button ads-button--primary thank-you-btn thank-you-btn--call"
+                className="yd-button yd-button--primary thank-you-btn thank-you-btn--call"
               >
                 <FaPhoneAlt /> Call Now
               </a>
@@ -76,7 +76,7 @@ export default function ThankYouPage() {
 
             {/* Back to Home Button */}
             <div className="thank-you-home-action">
-              <Link href="/" className="ads-button ads-button--secondary thank-you-home-btn">
+              <Link href="/" className="yd-button yd-button--secondary thank-you-home-btn">
                 <FaHome /> Back to Home
               </Link>
             </div>

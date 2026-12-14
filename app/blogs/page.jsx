@@ -38,7 +38,7 @@ export default async function BlogsPage() {
     <SiteShell>
       <main className="blog-page">
         <section className="blog-hero">
-          <p className="ads-eyebrow">Google Ads Blog</p>
+          <p className="yd-eyebrow">Google Ads Blog</p>
           <h1>Google Ads tips, strategy, and local lead generation ideas.</h1>
           <p>Read practical posts from Yash Deliwala on running better Google Ads campaigns.</p>
         </section>

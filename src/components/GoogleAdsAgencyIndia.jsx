@@ -269,15 +269,15 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
   const pricingTiers = AGENCY_PRICING_TIERS;
 
   return (
-    <div className="ads-site">
+    <div className="yd-site">
       <FloatingContactButtons />
       <AdsHeader variant="inner" />
 
       <main>
         {/* Section 1: Hero */}
-        <section id="home" className="ads-hero">
-          <div className="ads-hero__content">
-            <p className="ads-eyebrow">
+        <section id="home" className="yd-hero">
+          <div className="yd-hero__content">
+            <p className="yd-eyebrow">
               <FaGoogle />
               Google Ads Agency in India
             </p>
@@ -285,18 +285,18 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
             {/* CRITICAL SEO: Single H1 on the entire page */}
             <h1>Google Ads Agency in India</h1>
 
-            <p className="ads-hero__text">
+            <p className="yd-hero__text">
               Turn your advertising budget into qualified leads, phone calls, and revenue.
               Hire <strong>Yash Deliwala</strong> — a top Google Ads agency expert in India & Surat
               specializing in high-ROI Search Ads, Performance Max, and conversion tracking for local SMBs.
             </p>
 
-            <div className="ads-trust-badge-line">
+            <div className="yd-trust-badge-line">
               <FaCheckCircle className="text-emerald-500" />
               <span>Managing ₹50L+ ad spend for Indian businesses with 100% transparent reporting</span>
             </div>
 
-            <div className="ads-logo-panel">
+            <div className="yd-logo-panel">
               <img
                 src="/clients/logo (2).jpeg"
                 alt="Yash Deliwala - Google Ads Agency in India and PPC Expert in Surat"
@@ -310,13 +310,13 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
               </div>
             </div>
 
-            <div className="ads-actions">
-              <a className="ads-button ads-button--primary" href="#contact">
+            <div className="yd-actions">
+              <a className="yd-button yd-button--primary" href="#contact">
                 <FaCheckCircle />
                 Book Consultation
               </a>
               <a
-                className="ads-button ads-button--secondary"
+                className="yd-button yd-button--secondary"
                 href={WHATSAPP_LINK}
                 target="_blank"
                 rel="noreferrer"
@@ -326,7 +326,7 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
               </a>
             </div>
 
-            <div className="ads-hero__proof">
+            <div className="yd-hero__proof">
               <div>
                 <strong>₹50L+</strong>
                 <span>Ad Spend Managed Across India</span>
@@ -342,7 +342,7 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
             </div>
           </div>
 
-          <div className="ads-hero__media" aria-label="Yash Deliwala - Google Ads Agency Expert in Surat, India">
+          <div className="yd-hero__media" aria-label="Yash Deliwala - Google Ads Agency Expert in Surat, India">
             <img
               src="/clients/yash-deliwala.jpeg"
               alt="Yash Deliwala, Google Ads Agency Expert in India and PPC Consultant in Surat"
@@ -355,25 +355,25 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
         </section>
 
         {/* Section 2: Problem / Pain Points */}
-        <section className="ads-section ads-agency-pain">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section className="yd-section yd-agency-pain">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaExclamationTriangle />
               Common Campaign Pitfalls
             </p>
 
             {/* CRITICAL SEO: H2 containing variation */}
             <h2>Why Most Businesses Waste Money on Google Ads in India</h2>
-            <p className="ads-section-subhead">
+            <p className="yd-section-subhead">
               Running Google Ads without a focused local strategy often leads to high bills and zero leads.
               Here are the common challenges Indian business owners face before working with an expert:
             </p>
           </div>
 
-          <div className="ads-pain-grid">
+          <div className="yd-pain-grid">
             {painPoints.map((item, idx) => (
-              <article key={idx} className="ads-pain-card">
-                <div className="ads-pain-card__icon">{item.icon}</div>
+              <article key={idx} className="yd-pain-card">
+                <div className="yd-pain-card__icon">{item.icon}</div>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>
               </article>
@@ -382,26 +382,26 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
         </section>
 
         {/* Section 3: Services Offered */}
-        <section id="services" className="ads-section ads-agency-services">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section id="services" className="yd-section yd-agency-services">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaTools />
               Our Core PPC Offerings
             </p>
 
             {/* CRITICAL SEO: H2 containing variation "PPC Management Services India" */}
             <h2>PPC Management Services India</h2>
-            <p className="ads-section-subhead">
+            <p className="yd-section-subhead">
               Comprehensive Google Ads solutions tailored to generate phone calls, form enquiries,
               and e-commerce sales for businesses in Surat, Gujarat, and nationwide.
             </p>
           </div>
 
-          <div className="ads-service-grid">
+          <div className="yd-service-grid">
             {services.map((service) => (
-              <article className="ads-card ads-card--service" key={service.title}>
-                <div className="ads-card__header">
-                  <span className="ads-card-badge">{service.badge}</span>
+              <article className="yd-card yd-card--service" key={service.title}>
+                <div className="yd-card__header">
+                  <span className="yd-card-badge">{service.badge}</span>
                 </div>
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
@@ -414,25 +414,25 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
         <GoogleAdsDashboards />
 
         {/* Section 4: Why Work With Me */}
-        <section className="ads-section ads-agency-why">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section className="yd-section yd-agency-why">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaUserCheck />
               The Freelance Agency Advantage
             </p>
 
             {/* CRITICAL SEO: H2 containing variation "Why Choose a Google Ads Agency in India" */}
             <h2>Why Choose a Google Ads Agency in India</h2>
-            <p className="ads-section-subhead">
+            <p className="yd-section-subhead">
               Skip traditional agency bureaucracy. Get senior-level campaign strategy, 100% transparent access,
               and direct communication that drives real business growth.
             </p>
           </div>
 
-          <div className="ads-why-grid">
+          <div className="yd-why-grid">
             {whyWorkWithMe.map((point) => (
-              <article className="ads-why-card" key={point.title}>
-                <div className="ads-why-card__check">✓</div>
+              <article className="yd-why-card" key={point.title}>
+                <div className="yd-why-card__check">✓</div>
                 <div>
                   <h3>{point.title}</h3>
                   <p>{point.description}</p>
@@ -443,24 +443,24 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
         </section>
 
         {/* Section 5: Process */}
-        <section id="process" className="ads-section ads-process-section">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section id="process" className="yd-section yd-process-section">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaRocket className="text-blue-500" />
               Simple 4-Step Workflow
             </p>
             <h2>How We Audit, Launch & Scale Your Google Ads</h2>
-            <p className="ads-section-subhead">
+            <p className="yd-section-subhead">
               A transparent, battle-tested PPC methodology designed to maximize lead quality and campaign ROI.
             </p>
           </div>
 
-          <div className="ads-process-grid">
+          <div className="yd-process-grid">
             {processSteps.map((step) => (
-              <article className="ads-process-card" key={step.step}>
-                <div className="ads-process-card__top">
-                  <span className="ads-process-step-badge">Step {step.step}</span>
-                  <div className="ads-process-icon-box">{step.icon}</div>
+              <article className="yd-process-card" key={step.step}>
+                <div className="yd-process-card__top">
+                  <span className="yd-process-step-badge">Step {step.step}</span>
+                  <div className="yd-process-icon-box">{step.icon}</div>
                 </div>
                 <h3>{step.title}</h3>
                 <p>{step.description}</p>
@@ -470,31 +470,31 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
         </section>
 
         {/* Section 6: Case Study / Results Section */}
-        <section id="results" className="ads-section ads-agency-cases">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section id="results" className="yd-section yd-agency-cases">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaSearchDollar />
               Proven Campaign Results
             </p>
 
             {/* CRITICAL SEO: H2 containing variation "Google Ads Expert in Surat" */}
             <h2>Google Ads Expert in Surat & Pan-India Results</h2>
-            <p className="ads-section-subhead">
+            <p className="yd-section-subhead">
               Explore how targeted Google Ads campaigns helped local businesses in Surat and across India achieve higher lead volume and lower acquisition costs.
             </p>
           </div>
 
-          <div className="ads-case-grid">
+          <div className="yd-case-grid">
             {caseStudies.map((caseItem, index) => (
-              <article key={index} className="ads-case-card">
-                <div className="ads-case-card__top">
-                  <span className="ads-case-industry">{caseItem.industry}</span>
-                  <span className="ads-case-location">
+              <article key={index} className="yd-case-card">
+                <div className="yd-case-card__top">
+                  <span className="yd-case-industry">{caseItem.industry}</span>
+                  <span className="yd-case-location">
                     <FaMapMarkerAlt /> {caseItem.location}
                   </span>
                 </div>
                 <h3>{caseItem.results}</h3>
-                <div className="ads-case-metrics">
+                <div className="yd-case-metrics">
                   <div>
                     <span>Ad Spend</span>
                     <strong>{caseItem.spend}</strong>
@@ -511,19 +511,19 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
         </section>
 
         {/* Client Logos Section */}
-        <section id="clients" className="ads-section ads-clients">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section id="clients" className="yd-section yd-clients">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaGoogle />
               Client Work
             </p>
             <h2>Trusted by Businesses That Want Better Visibility, Leads, and PPC Results</h2>
           </div>
 
-          <div className="ads-client-grid">
+          <div className="yd-client-grid">
             {clients.map((client) => (
-              <div className="ads-client-card" key={client.name} aria-label={client.name}>
-                <div className="ads-client-card__logo">
+              <div className="yd-client-card" key={client.name} aria-label={client.name}>
+                <div className="yd-client-card__logo">
                   <img src={client.image} alt={`${client.name} client logo`} />
                 </div>
               </div>
@@ -532,25 +532,25 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
         </section>
 
         {/* Section 7: Testimonials Section */}
-        <section id="testimonials" className="ads-section ads-agency-testimonials">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section id="testimonials" className="yd-section yd-agency-testimonials">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaQuoteLeft />
               Client Reviews
             </p>
             <h2>What Indian Business Owners Say About Working With Yash</h2>
           </div>
 
-          <div className="ads-testimonial-grid">
+          <div className="yd-testimonial-grid">
             {testimonials.map((item, idx) => (
-              <article key={idx} className="ads-testimonial-card">
-                <div className="ads-testimonial-stars">
+              <article key={idx} className="yd-testimonial-card">
+                <div className="yd-testimonial-stars">
                   {[...Array(5)].map((_, i) => (
                     <FaStar key={i} className="text-amber-400" />
                   ))}
                 </div>
                 <p>"{item.quote}"</p>
-                <div className="ads-testimonial-author">
+                <div className="yd-testimonial-author">
                   <strong>{item.name}</strong>
                   <span>
                     {item.role} • {item.city}
@@ -565,33 +565,33 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
         <GoogleAdsShortsSection />
 
         {/* Section 8: Pricing/Packages Teaser */}
-        <section id="pricing" className="ads-section ads-pricing">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section id="pricing" className="yd-section yd-pricing">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaSearchDollar />
               Transparent Pricing
             </p>
             <h2>Google Ads Agency Packages & Plans</h2>
-            <p className="ads-section-subhead">
+            <p className="yd-section-subhead">
               Simple, transparent monthly retainers with no hidden fees or long-term lock-in contracts.
             </p>
           </div>
 
-          <div className="ads-pricing-grid">
+          <div className="yd-pricing-grid">
             {pricingTiers.map((tier, idx) => (
               <article
                 key={idx}
-                className={`ads-pricing-card ${tier.highlight ? "ads-pricing-card--highlight" : ""}`}
+                className={`yd-pricing-card ${tier.highlight ? "yd-pricing-card--highlight" : ""}`}
               >
-                {tier.highlight && <span className="ads-pricing-badge">Most Popular</span>}
-                <span className="ads-pricing-tier-name">{tier.name}</span>
-                <p className="ads-pricing-sub">{tier.subtitle}</p>
-                <div className="ads-pricing-amount">
+                {tier.highlight && <span className="yd-pricing-badge">Most Popular</span>}
+                <span className="yd-pricing-tier-name">{tier.name}</span>
+                <p className="yd-pricing-sub">{tier.subtitle}</p>
+                <div className="yd-pricing-amount">
                   <strong>{tier.price}</strong>
                   <span>/{tier.period}</span>
                 </div>
-                <p className="ads-pricing-budget">{tier.budget}</p>
-                <ul className="ads-pricing-features">
+                <p className="yd-pricing-budget">{tier.budget}</p>
+                <ul className="yd-pricing-features">
                   {tier.features.map((feat, fIdx) => (
                     <li key={fIdx}>
                       <FaCheckCircle className="text-blue-500" />
@@ -601,8 +601,8 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
                 </ul>
                 <a
                   href={tier.ctaLink}
-                  className={`ads-button ${
-                    tier.highlight ? "ads-button--primary" : "ads-button--secondary"
+                  className={`yd-button ${
+                    tier.highlight ? "yd-button--primary" : "yd-button--secondary"
                   } w-full mt-6`}
                 >
                   {tier.ctaText}
@@ -613,20 +613,20 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
         </section>
 
         {/* Section 9: FAQ Section */}
-        <section id="faq" className="ads-section ads-faq">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section id="faq" className="yd-section yd-faq">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaQuestionCircle />
               Frequently Asked Questions
             </p>
             <h2>Google Ads Agency FAQ for Indian Businesses</h2>
-            <p className="ads-section-subhead">
+            <p className="yd-section-subhead">
               Common questions answered to help you choose the right Google Ads agency in India.
             </p>
           </div>
 
-          <div className="ads-faq__list">
-            <details className="ads-faq__item" open>
+          <div className="yd-faq__list">
+            <details className="yd-faq__item" open>
               <summary>How much does a Google Ads agency charge in India?</summary>
               <p>
                 In India, Google Ads agency management fees typically range from ₹15,000 to ₹50,000+
@@ -634,7 +634,7 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
                 freelancer/consultant models start at ₹15,000/month with zero hidden overheads.
               </p>
             </details>
-            <details className="ads-faq__item">
+            <details className="yd-faq__item">
               <summary>How long does it take to see results from Google Ads?</summary>
               <p>
                 Search Ads can generate leads, phone calls, and WhatsApp enquiries within the first 24
@@ -642,7 +642,7 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
                 and cost-per-lead reduction peak over 30 to 60 days of continuous data refining.
               </p>
             </details>
-            <details className="ads-faq__item">
+            <details className="yd-faq__item">
               <summary>Do I need a big budget to start Google Ads in India?</summary>
               <p>
                 No. You can start with a modest ad budget of ₹15,000 to ₹30,000 per month (paid directly
@@ -650,7 +650,7 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
                 small budgets can yield excellent qualified leads in Surat and across India.
               </p>
             </details>
-            <details className="ads-faq__item">
+            <details className="yd-faq__item">
               <summary>What's the difference between Search and Performance Max campaigns?</summary>
               <p>
                 Google Search Ads display text ads to users actively searching for specific keywords on Google.
@@ -663,14 +663,14 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
 
         {/* Section 10: Internal Links to Blog Posts */}
         {blogs && blogs.length > 0 && (
-          <section id="blogs" className="ads-section ads-agency-blogs">
-            <div className="ads-section__heading">
-              <p className="ads-eyebrow">
+          <section id="blogs" className="yd-section yd-agency-blogs">
+            <div className="yd-section__heading">
+              <p className="yd-eyebrow">
                 <FaBookOpen />
                 Google Ads Insights & Guides
               </p>
               <h2>Learn How to Optimize Your Google Ads ROI</h2>
-              <p className="ads-section-subhead">
+              <p className="yd-section-subhead">
                 Read actionable PPC tips, local lead generation guides, and Google Ads strategies from Yash Deliwala.
               </p>
             </div>
@@ -682,7 +682,7 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
             </div>
 
             <div className="text-center mt-8">
-              <a href="/blogs" className="ads-button ads-button--secondary inline-flex items-center gap-2">
+              <a href="/blogs" className="yd-button yd-button--secondary inline-flex items-center gap-2">
                 Explore All Google Ads Articles <FaArrowRight />
               </a>
             </div>
@@ -690,9 +690,9 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
         )}
 
         {/* Section 11: Final CTA Section with Contact Form */}
-        <section id="contact" className="ads-contact">
-          <div className="ads-contact__copy">
-            <p className="ads-eyebrow">
+        <section id="contact" className="yd-contact">
+          <div className="yd-contact__copy">
+            <p className="yd-eyebrow">
               <FaPhoneAlt />
               Google Ads Consultation
             </p>
@@ -702,7 +702,7 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
               I will analyze your current campaign structure and outline a step-by-step PPC strategy.
             </p>
 
-            <div className="ads-contact__quick">
+            <div className="yd-contact__quick">
               <a href={`tel:${PHONE_NUMBER}`}>
                 <FaPhoneAlt className="inline mr-2" /> {PHONE_NUMBER}
               </a>
@@ -718,7 +718,7 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
             </div>
           </div>
 
-          <form className="ads-form" action="https://api.web3forms.com/submit" method="POST">
+          <form className="yd-form" action="https://api.web3forms.com/submit" method="POST">
             <input type="hidden" name="access_key" value="2c6efe99-dc5c-4acc-b523-656523121182" />
             <input type="text" name="name" required placeholder="Your Full Name" />
             <input type="email" name="email" required placeholder="Email Address" />
@@ -729,7 +729,7 @@ export default function GoogleAdsAgencyIndia({ blogs = [] }) {
               rows={5}
               placeholder="Tell me about your business, target locations (Surat or India-wide), and Google Ads goal"
             />
-            <button type="submit" className="ads-button ads-button--primary w-full">
+            <button type="submit" className="yd-button yd-button--primary w-full">
               Book Consultation
             </button>
           </form>

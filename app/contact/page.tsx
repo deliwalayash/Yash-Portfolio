@@ -47,14 +47,14 @@ export default function ContactPage() {
   return (
     <SiteShell>
       {/* Hero Section */}
-      <section className="ads-hero">
-        <div className="ads-hero__content">
-          <p className="ads-eyebrow">
+      <section className="yd-hero">
+        <div className="yd-hero__content">
+          <p className="yd-eyebrow">
             <FaGoogle />
             Google Ads Expert &amp; PPC Consultant
           </p>
           <h1>Get in Touch with Yash Deliwala</h1>
-          <p className="ads-hero__text">
+          <p className="yd-hero__text">
             Looking to start a high-ROI Google Ads campaign or optimize your existing account? Book a 1-on-1 consultation or message directly on WhatsApp.
           </p>
 
@@ -71,25 +71,25 @@ export default function ContactPage() {
         </div>
 
         {/* Profile Card */}
-        <div className="ads-hero__media">
-          <div className="ads-profile-card">
-            <div className="ads-profile-card__avatar-wrap">
+        <div className="yd-hero__media">
+          <div className="yd-profile-card">
+            <div className="yd-profile-card__avatar-wrap">
               <Image
                 src="/clients/yash-deliwala.jpeg"
                 alt="Yash Deliwala - Google Ads Expert in India"
                 width={160}
                 height={160}
-                className="ads-profile-card__avatar"
+                className="yd-profile-card__avatar"
                 priority
               />
             </div>
             <h2>Yash Deliwala</h2>
-            <p className="ads-profile-card__title">Google Ads Expert &amp; PPC Consultant</p>
-            <p className="ads-profile-card__meta">
+            <p className="yd-profile-card__title">Google Ads Expert &amp; PPC Consultant</p>
+            <p className="yd-profile-card__meta">
               <FaMapMarkerAlt /> Surat, Gujarat &amp; Pan-India
             </p>
 
-            <a href="/vcf" className="ads-button ads-button--primary" style={{ width: "100%", justifyContent: "center", marginTop: "16px" }}>
+            <a href="/vcf" className="yd-button yd-button--primary" style={{ width: "100%", justifyContent: "center", marginTop: "16px" }}>
               <FaUserPlus /> Save VCF Contact Card
             </a>
           </div>
@@ -97,9 +97,9 @@ export default function ContactPage() {
       </section>
 
       {/* Direct Contact Cards */}
-      <section className="ads-section">
-        <div className="ads-section__heading">
-          <p className="ads-eyebrow">
+      <section className="yd-section">
+        <div className="yd-section__heading">
+          <p className="yd-eyebrow">
             <FaPhoneAlt />
             Direct Channels
           </p>
@@ -110,9 +110,9 @@ export default function ContactPage() {
       </section>
 
       {/* Inquiry Form Section */}
-      <section className="ads-section ads-contact" id="contact-form">
-        <div className="ads-contact__copy">
-          <p className="ads-eyebrow">
+      <section className="yd-section yd-contact" id="contact-form">
+        <div className="yd-contact__copy">
+          <p className="yd-eyebrow">
             <FaGoogle />
             Google Ads Consultation
           </p>
@@ -120,7 +120,7 @@ export default function ContactPage() {
           <p>
             Share your business, target location, monthly budget, and current ad goal. I will help you understand what to fix first and how to run your Google Ads more cleanly.
           </p>
-          <div className="ads-contact__quick">
+          <div className="yd-contact__quick">
             <a href={`tel:${PHONE_NUMBER}`}>{PHONE_NUMBER}</a>
             <a href="mailto:yashdeliwala10@gmail.com">yashdeliwala10@gmail.com</a>
           </div>

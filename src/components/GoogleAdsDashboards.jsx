@@ -205,14 +205,14 @@ export default function GoogleAdsDashboards() {
   const handleCategoryChange = useCallback((id) => setActiveCategory(id), []);
 
   return (
-    <section id="results" className="ads-section ads-dashboards-section">
-      <div className="ads-section__heading">
-        <p className="ads-eyebrow">
+    <section id="results" className="yd-section yd-dashboards-section">
+      <div className="yd-section__heading">
+        <p className="yd-eyebrow">
           <FaGoogle />
           Proven Campaign Results
         </p>
         <h2>Real Google Ads Performance & Daily Budgets.</h2>
-        <p className="ads-section__subtext">
+        <p className="yd-section__subtext">
           Explore real Google Ads campaigns across healthcare, courier, furniture, legal, manufacturing, real estate, salon, and solar energy industries with daily budgets ranging from ₹400 to ₹1,000/day.
         </p>
       </div>
@@ -221,7 +221,7 @@ export default function GoogleAdsDashboards() {
       <GoogleAdsConsoleDashboard />
 
       {/* Category Filter Tabs */}
-      <div className="ads-dashboard-tabs" role="tablist" aria-label="Filter dashboards by industry">
+      <div className="yd-dashboard-tabs" role="tablist" aria-label="Filter dashboards by industry">
         {categories.map((cat) => {
           const count =
             cat.id === "all"
@@ -233,47 +233,47 @@ export default function GoogleAdsDashboards() {
               type="button"
               role="tab"
               aria-selected={activeCategory === cat.id}
-              className={`ads-dashboard-tab ${activeCategory === cat.id ? "ads-dashboard-tab--active" : ""}`}
+              className={`yd-dashboard-tab ${activeCategory === cat.id ? "yd-dashboard-tab--active" : ""}`}
               onClick={() => handleCategoryChange(cat.id)}
             >
               <span>{cat.label}</span>
-              <span className="ads-dashboard-tab__count">{count}</span>
+              <span className="yd-dashboard-tab__count">{count}</span>
             </button>
           );
         })}
       </div>
 
       {/* Campaign Cards Grid (9 Clients - 3 Complete Rows of 3) */}
-      <div className="ads-dashboard-grid">
+      <div className="yd-dashboard-grid">
         {filteredDashboards.map((item) => {
           return (
-            <div key={item.id} className="ads-dashboard-card">
+            <div key={item.id} className="yd-dashboard-card">
               {/* Category Pill Badge */}
-              <div className="ads-dashboard-card__badge-row">
-                <span className="ads-dashboard-card__pill">{item.badge}</span>
+              <div className="yd-dashboard-card__badge-row">
+                <span className="yd-dashboard-card__pill">{item.badge}</span>
               </div>
 
               {/* Title */}
-              <h3 className="ads-dashboard-card__title">{item.title}</h3>
+              <h3 className="yd-dashboard-card__title">{item.title}</h3>
 
               {/* Budget in Gold */}
-              <div className="ads-dashboard-card__budget">{item.budget}</div>
+              <div className="yd-dashboard-card__budget">{item.budget}</div>
 
               {/* Description */}
-              <p className="ads-dashboard-card__desc">{item.description}</p>
+              <p className="yd-dashboard-card__desc">{item.description}</p>
 
               {/* Bullet Points */}
-              <ul className="ads-dashboard-card__bullets">
+              <ul className="yd-dashboard-card__bullets">
                 {item.highlights.map((point, idx) => (
                   <li key={idx}>
-                    <span className="ads-dashboard-card__dot">•</span>
+                    <span className="yd-dashboard-card__dot">•</span>
                     <span>{point}</span>
                   </li>
                 ))}
               </ul>
 
               {/* Gold Left Border Highlight Metric Box */}
-              <div className="ads-dashboard-card__metric-box">
+              <div className="yd-dashboard-card__metric-box">
                 <span>{item.resultMetric}</span>
               </div>
             </div>

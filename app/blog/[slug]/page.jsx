@@ -145,7 +145,7 @@ export default async function BlogDetailPage({ params }) {
               <div className="blog-bottom-cta">
                 <h3>Want to Scale Your Business with Google Ads?</h3>
                 <p>Get direct campaign planning, Search ad setup, and lead optimization with Yash Deliwala.</p>
-                <a href={WHATSAPP_LINK} target="_blank" rel="noreferrer" className="ads-button ads-button--primary">
+                <a href={WHATSAPP_LINK} target="_blank" rel="noreferrer" className="yd-button yd-button--primary">
                   <FaWhatsapp /> Chat with Yash on WhatsApp
                 </a>
               </div>

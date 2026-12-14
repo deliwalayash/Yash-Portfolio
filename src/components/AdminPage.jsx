@@ -363,7 +363,7 @@ export default function AdminPage() {
       <SiteShell>
         <main className="admin-page">
           <section className="admin-login">
-            <p className="ads-eyebrow">Admin Login</p>
+            <p className="yd-eyebrow">Admin Login</p>
             <h1>Manage Website</h1>
             <form onSubmit={handleLogin} className="admin-form">
               <input type="email" required placeholder="Admin email" value={email} onChange={(event) => setEmail(event.target.value)} />
@@ -382,7 +382,7 @@ export default function AdminPage() {
       <main className="admin-page">
         <section className="admin-toolbar">
           <div>
-            <p className="ads-eyebrow">Admin Dashboard</p>
+            <p className="yd-eyebrow">Admin Dashboard</p>
             <h1>Content Manager</h1>
           </div>
           <button type="button" onClick={handleLogout}>Logout</button>

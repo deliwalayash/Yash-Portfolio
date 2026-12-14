@@ -6,9 +6,9 @@ import { trackConversion } from "../lib/conversions";
 
 export function ContactHeroActions() {
   return (
-    <div className="ads-actions">
+    <div className="yd-actions">
       <a
-        className="ads-button ads-button--primary"
+        className="yd-button yd-button--primary"
         href={WHATSAPP_LINK}
         target="_blank"
         rel="noreferrer"
@@ -17,7 +17,7 @@ export function ContactHeroActions() {
         <FaWhatsapp /> Chat on WhatsApp
       </a>
       <a
-        className="ads-button ads-button--secondary"
+        className="yd-button yd-button--secondary"
         href={`tel:${PHONE_NUMBER}`}
         onClick={() => trackConversion("call")}
       >
@@ -29,11 +29,11 @@ export function ContactHeroActions() {
 
 export function ContactChannelCards() {
   return (
-    <div className="ads-service-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))" }}>
+    <div className="yd-service-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))" }}>
       <a
         href={`tel:${PHONE_NUMBER}`}
         onClick={() => trackConversion("call")}
-        className="ads-card contact-channel-card"
+        className="yd-card contact-channel-card"
         style={{ textDecoration: "none" }}
       >
         <div className="contact-icon-badge contact-icon-badge--phone">
@@ -51,7 +51,7 @@ export function ContactChannelCards() {
         target="_blank"
         rel="noreferrer"
         onClick={() => trackConversion("whatsapp")}
-        className="ads-card contact-channel-card"
+        className="yd-card contact-channel-card"
         style={{ textDecoration: "none" }}
       >
         <div className="contact-icon-badge contact-icon-badge--whatsapp">
@@ -64,7 +64,7 @@ export function ContactChannelCards() {
         </span>
       </a>
 
-      <a href="mailto:yashdeliwala10@gmail.com" className="ads-card contact-channel-card" style={{ textDecoration: "none" }}>
+      <a href="mailto:yashdeliwala10@gmail.com" className="yd-card contact-channel-card" style={{ textDecoration: "none" }}>
         <div className="contact-icon-badge contact-icon-badge--email">
           <FaEnvelope />
         </div>

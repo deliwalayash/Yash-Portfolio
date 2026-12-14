@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useState } from "react";
 import {
   FaCheckCircle,
   FaGoogle,
@@ -122,13 +122,8 @@ function trackConversionEvent(eventName, eventParams = {}) {
 }
 
 export default function GoogleAdsLp() {
-  const [mounted, setMounted] = useState(false);
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   const handleFormSubmit = useCallback(async (e) => {
     e.preventDefault();
@@ -168,8 +163,6 @@ export default function GoogleAdsLp() {
   const processSteps = LP_PROCESS_STEPS;
   const testimonials = LP_TESTIMONIALS;
   const faqs = LP_FAQS;
-
-  if (!mounted) return null;
 
   return (
     <div className="lp-site">
@@ -236,7 +229,7 @@ export default function GoogleAdsLp() {
                     <p>Yash will review your details and connect with you on WhatsApp / phone shortly.</p>
                   </div>
                 ) : (
-                  <form onSubmit={handleFormSubmit} className="lp-form">
+                  <form onSubmit={handleFormSubmit} className="lp-form" suppressHydrationWarning>
                     <input
                       type="hidden"
                       name="access_key"
@@ -256,6 +249,7 @@ export default function GoogleAdsLp() {
                         name="name"
                         required
                         placeholder="e.g. Rahul Sharma"
+                        suppressHydrationWarning
                       />
                     </div>
 
@@ -267,6 +261,7 @@ export default function GoogleAdsLp() {
                         name="phone"
                         required
                         placeholder="e.g. +91 98765 43210"
+                        suppressHydrationWarning
                       />
                     </div>
 

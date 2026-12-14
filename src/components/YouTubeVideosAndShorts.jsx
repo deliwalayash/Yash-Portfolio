@@ -25,9 +25,9 @@ export function GoogleAdsVideosSection({ cityName, serviceName = "Google Ads" })
     : "Watch how Google Search Ads can help generate better leads.";
 
   return (
-    <section id="video" className="ads-section ads-video-section" style={{ background: "#f8fafc", padding: "64px 20px" }} suppressHydrationWarning>
-      <div className="ads-section__heading" style={{ maxWidth: "840px", margin: "0 auto 36px", textAlign: "center" }}>
-        <p className="ads-eyebrow" style={{ display: "inline-flex", alignItems: "center", gap: "8px", color: "#1f7aec", fontWeight: 800, textTransform: "uppercase", fontSize: "13px" }}>
+    <section id="video" className="yd-section yd-video-section" style={{ background: "#f8fafc", padding: "64px 20px" }} suppressHydrationWarning>
+      <div className="yd-section__heading" style={{ maxWidth: "840px", margin: "0 auto 36px", textAlign: "center" }}>
+        <p className="yd-eyebrow" style={{ display: "inline-flex", alignItems: "center", gap: "8px", color: "#1f7aec", fontWeight: 800, textTransform: "uppercase", fontSize: "13px" }}>
           <FaGoogle />
           Google Ads Videos
         </p>
@@ -37,10 +37,10 @@ export function GoogleAdsVideosSection({ cityName, serviceName = "Google Ads" })
       </div>
 
       <div style={{ maxWidth: "1280px", margin: "0 auto", width: "100%", boxSizing: "border-box" }}>
-        <div className="ads-video-grid-responsive">
+        <div className="yd-video-grid-responsive">
           {featuredVideos.map((video) => (
-            <article className="ads-custom-video-card" key={video.id} suppressHydrationWarning>
-              <div className="ads-custom-video-frame">
+            <article className="yd-custom-video-card" key={video.id} suppressHydrationWarning>
+              <div className="yd-custom-video-frame">
                 <iframe
                   src={`https://www.youtube.com/embed/${video.id}`}
                   title={video.title}
@@ -50,11 +50,11 @@ export function GoogleAdsVideosSection({ cityName, serviceName = "Google Ads" })
                   loading="lazy"
                 />
               </div>
-              <div className="ads-custom-video-body">
-                <span className="ads-custom-video-tag">{video.tag}</span>
-                <h3 className="ads-custom-video-title">{video.title}</h3>
-                <div className="ads-custom-video-footer">
-                  <FaYoutube className="ads-youtube-icon" />
+              <div className="yd-custom-video-body">
+                <span className="yd-custom-video-tag">{video.tag}</span>
+                <h3 className="yd-custom-video-title">{video.title}</h3>
+                <div className="yd-custom-video-footer">
+                  <FaYoutube className="yd-youtube-icon" />
                   <span>YouTube Guide</span>
                 </div>
               </div>
@@ -64,7 +64,7 @@ export function GoogleAdsVideosSection({ cityName, serviceName = "Google Ads" })
 
         {/* YouTube Channel Spotlight Banner */}
         <div
-          className="ads-youtube-channel-banner"
+          className="yd-youtube-channel-banner"
           style={{
             marginTop: "32px",
             background: "linear-gradient(135deg, #0f172a 0%, #1e293b 100%)",
@@ -188,9 +188,9 @@ export function GoogleAdsShortsSection({ cityName }) {
   };
 
   return (
-    <section id="shorts" className="ads-section ads-shorts-section" style={{ background: "#ffffff", padding: "64px 20px" }} suppressHydrationWarning>
-      <div className="ads-section__heading" style={{ maxWidth: "840px", margin: "0 auto 36px", textAlign: "center" }}>
-        <p className="ads-eyebrow" style={{ display: "inline-flex", alignItems: "center", gap: "8px", color: "#ef4444", fontWeight: 800, textTransform: "uppercase", fontSize: "13px" }}>
+    <section id="shorts" className="yd-section yd-shorts-section" style={{ background: "#ffffff", padding: "64px 20px" }} suppressHydrationWarning>
+      <div className="yd-section__heading" style={{ maxWidth: "840px", margin: "0 auto 36px", textAlign: "center" }}>
+        <p className="yd-eyebrow" style={{ display: "inline-flex", alignItems: "center", gap: "8px", color: "#ef4444", fontWeight: 800, textTransform: "uppercase", fontSize: "13px" }}>
           <FaYoutube style={{ color: "#ef4444", fontSize: "16px" }} />
           YouTube Shorts
         </p>
@@ -203,10 +203,10 @@ export function GoogleAdsShortsSection({ cityName }) {
       </div>
 
       <div style={{ maxWidth: "1280px", margin: "0 auto", width: "100%", boxSizing: "border-box" }}>
-        <div className="ads-shorts-grid-responsive">
+        <div className="yd-shorts-grid-responsive">
           {shorts.slice(0, visibleCount).map((short, idx) => (
-            <article className="ads-custom-short-card" key={short.id || idx} suppressHydrationWarning>
-              <div className="ads-custom-short-frame">
+            <article className="yd-custom-short-card" key={short.id || idx} suppressHydrationWarning>
+              <div className="yd-custom-short-frame">
                 <iframe
                   src={short.src}
                   title={short.title}
@@ -222,7 +222,7 @@ export function GoogleAdsShortsSection({ cityName }) {
 
         {/* Action Buttons: Load More & View All on YouTube */}
         <div
-          className="ads-shorts-actions"
+          className="yd-shorts-actions"
           style={{
             display: "flex",
             alignItems: "center",
@@ -236,7 +236,7 @@ export function GoogleAdsShortsSection({ cityName }) {
             <button
               type="button"
               onClick={handleLoadMore}
-              className="ads-shorts-load-more-btn"
+              className="yd-shorts-load-more-btn"
               style={{
                 display: "inline-flex",
                 alignItems: "center",
@@ -262,7 +262,7 @@ export function GoogleAdsShortsSection({ cityName }) {
             href={YOUTUBE_CHANNEL_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="ads-shorts-view-all-btn"
+            className="yd-shorts-view-all-btn"
             style={{
               display: "inline-flex",
               alignItems: "center",

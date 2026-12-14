@@ -302,7 +302,7 @@ export default function LeadsPage() {
     return (
       <main className="leads-page leads-page--center">
         <section className="leads-auth">
-          <p className="ads-eyebrow">Lead Capture</p>
+          <p className="yd-eyebrow">Lead Capture</p>
           <h1>Loading leads...</h1>
         </section>
       </main>
@@ -314,7 +314,7 @@ export default function LeadsPage() {
       <main className="leads-page leads-page--center">
         <section className="leads-auth">
           <img src="/clients/logo (2).jpeg" alt="Yash Deliwala" decoding="async" width="60" height="60" />
-          <p className="ads-eyebrow">Private Lead Capture</p>
+          <p className="yd-eyebrow">Private Lead Capture</p>
           <h1>Login to save leads</h1>
           <form onSubmit={handleLogin}>
             <input
@@ -344,7 +344,7 @@ export default function LeadsPage() {
       <section className="leads-shell">
         <div className="leads-header">
           <div>
-            <p className="ads-eyebrow">Lead Capture CRM</p>
+            <p className="yd-eyebrow">Lead Capture CRM</p>
             <h1>Clients, Suppliers & Influencers Management</h1>
           </div>
           <button className="leads-logout" type="button" onClick={handleLogout}>

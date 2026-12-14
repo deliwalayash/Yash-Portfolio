@@ -401,7 +401,7 @@ export function BlogSidebar({ suggestedBlogs = [] }) {
           <h3>Yash Deliwala</h3>
           <span>Google Ads Expert in India</span>
           <p>Helping Indian businesses run profitable Google Ads for leads, calls, and WhatsApp sales enquiries.</p>
-          <a href={WHATSAPP_LINK} target="_blank" rel="noreferrer" className="ads-button ads-button--primary blog-author-widget__btn">
+          <a href={WHATSAPP_LINK} target="_blank" rel="noreferrer" className="yd-button yd-button--primary blog-author-widget__btn">
             Chat on WhatsApp
           </a>
         </div>
@@ -429,7 +429,7 @@ export function BlogSidebar({ suggestedBlogs = [] }) {
       <div className="blog-sidebar__widget blog-cta-widget">
         <h3>Need Google Ads Results?</h3>
         <p>Get a direct campaign review and Search Ads structure built for your business goals.</p>
-        <a href="#contact" className="ads-button ads-button--secondary">
+        <a href="#contact" className="yd-button yd-button--secondary">
           Book Consultation
         </a>
       </div>
@@ -453,7 +453,7 @@ export const BlogCard = memo(function BlogCard({ blog }) {
 
 export function SiteShell({ children }) {
   return (
-    <div className="ads-site">
+    <div className="yd-site">
       <AdsHeader variant="inner" />
       {children}
       <AdsFooter />
@@ -683,7 +683,7 @@ export function ConfigNotice() {
     <SiteShell>
       <main className="blog-page">
         <section className="blog-hero">
-          <p className="ads-eyebrow">Setup needed</p>
+          <p className="yd-eyebrow">Setup needed</p>
           <h1>Supabase keys are missing.</h1>
           <p>
             Add Supabase URL and anon key in `.env`. Next.js can read your
@@ -698,25 +698,25 @@ export function ConfigNotice() {
 
 export function GoogleAdsLanding({ blogs = [] }) {
   return (
-    <div className="ads-site">
+    <div className="yd-site">
       <FloatingContactButtons />
       <AdsHeader />
 
       <main>
-        <section id="home" className="ads-hero">
-          <div className="ads-hero__content">
-            <p className="ads-eyebrow">
+        <section id="home" className="yd-hero">
+          <div className="yd-hero__content">
+            <p className="yd-eyebrow">
               <FaGoogle />
               Google Ads Expert in India
             </p>
             <h1>Google Ads Expert in India for Search Ads, Leads and Sales.</h1>
-            <p className="ads-hero__text">
+            <p className="yd-hero__text">
               Hire Yash Deliwala for Google Ads management, PPC campaigns,
               Search Ads, Performance Max, lead generation, and conversion
               tracking for businesses across India.
             </p>
 
-            <div className="ads-logo-panel">
+            <div className="yd-logo-panel">
               <img src="/clients/logo (2).jpeg" alt="Yash Deliwala Google Ads Expert logo" decoding="async" width="50" height="50" />
               <div>
                 <strong>Yash Deliwala</strong>
@@ -724,21 +724,21 @@ export function GoogleAdsLanding({ blogs = [] }) {
               </div>
             </div>
 
-            <div className="ads-actions">
+            <div className="yd-actions">
               <TrackedWhatsAppLink
-                className="ads-button ads-button--primary"
+                className="yd-button yd-button--primary"
                 href={WHATSAPP_LINK}
                 label="Home Hero WhatsApp Click"
               >
                 <FaWhatsapp />
                 WhatsApp Yash
               </TrackedWhatsAppLink>
-              <a className="ads-button ads-button--secondary" href="#contact">
+              <a className="yd-button yd-button--secondary" href="#contact">
                 Book Consultation
               </a>
             </div>
 
-            <div className="ads-hero__proof">
+            <div className="yd-hero__proof">
               {results.map((item) => (
                 <div key={item.value}>
                   <strong>{item.value}</strong>
@@ -748,7 +748,7 @@ export function GoogleAdsLanding({ blogs = [] }) {
             </div>
           </div>
 
-          <div className="ads-hero__media" aria-label="Yash Deliwala Google Ads Expert">
+          <div className="yd-hero__media" aria-label="Yash Deliwala Google Ads Expert">
             <img
               src="/clients/yash-deliwala.jpeg"
               alt="Yash Deliwala, Google Ads expert in India"
@@ -760,19 +760,19 @@ export function GoogleAdsLanding({ blogs = [] }) {
           </div>
         </section>
 
-        <section className="ads-section ads-seo-copy">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section className="yd-section yd-seo-copy">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaGoogle />
               Google Ads Freelancer &amp; Agency Services
             </p>
             <h2>India-focused Google Ads management for businesses that need real enquiries.</h2>
           </div>
 
-          <div className="ads-seo-copy__grid">
+          <div className="yd-seo-copy__grid">
             <div>
               <h3>
-                <a href="/google-ads-expert-surat" className="ads-internal-link">
+                <a href="/google-ads-expert-surat" className="yd-internal-link">
                   Google Ads Freelancer in India
                 </a>
               </h3>
@@ -780,21 +780,21 @@ export function GoogleAdsLanding({ blogs = [] }) {
                 Work directly with a Google Ads freelancer who manages keyword
                 research, campaign setup, ad copy, budget control, and ongoing
                 optimization without confusing layers.{" "}
-                <a href="/google-ads-expert-surat" className="ads-inline-link">
+                <a href="/google-ads-expert-surat" className="yd-inline-link">
                   See campaign results from Surat →
                 </a>
               </p>
             </div>
             <div>
               <h3>
-                <a href="/google-ads-agency-india" className="ads-internal-link">
+                <a href="/google-ads-agency-india" className="yd-internal-link">
                   Google Ads Agency Style Process
                 </a>
               </h3>
               <p>
                 Get a structured agency-style workflow with account audit,
                 conversion tracking, search campaign planning,{" "}
-                <a href="/google-ads-agency-india" className="ads-inline-link">
+                <a href="/google-ads-agency-india" className="yd-inline-link">
                   Performance Max management
                 </a>
                 , and clear reporting.
@@ -806,9 +806,9 @@ export function GoogleAdsLanding({ blogs = [] }) {
                 Target people searching for your service on Google and convert
                 that traffic into calls, forms, WhatsApp enquiries, and sales
                 conversations. We serve businesses across{" "}
-                <a href="/google-ads-expert-mumbai" className="ads-inline-link">Mumbai</a>,{" "}
-                <a href="/google-ads-expert-delhi" className="ads-inline-link">Delhi</a>, and{" "}
-                <a href="/google-ads-expert-ahmedabad" className="ads-inline-link">Ahmedabad</a>.
+                <a href="/google-ads-expert-mumbai" className="yd-inline-link">Mumbai</a>,{" "}
+                <a href="/google-ads-expert-delhi" className="yd-inline-link">Delhi</a>, and{" "}
+                <a href="/google-ads-expert-ahmedabad" className="yd-inline-link">Ahmedabad</a>.
               </p>
             </div>
           </div>
@@ -819,18 +819,18 @@ export function GoogleAdsLanding({ blogs = [] }) {
         <GoogleAdsVideosSection />
         <GoogleAdsShortsSection />
 
-        <section id="services" className="ads-section">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section id="services" className="yd-section">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaSearchDollar />
               Google Ads Management Services
             </p>
             <h2>Search Ads, PPC management, tracking, and lead generation in one place.</h2>
           </div>
 
-          <div className="ads-service-grid">
+          <div className="yd-service-grid">
             {services.map((service) => (
-              <div className="ads-card" key={service.title}>
+              <div className="yd-card" key={service.title}>
                 <FaChartLine />
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
@@ -839,27 +839,27 @@ export function GoogleAdsLanding({ blogs = [] }) {
           </div>
         </section>
 
-        <section id="pricing" className="ads-section ads-pricing">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section id="pricing" className="yd-section yd-pricing">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaSearchDollar />
               Pricing
             </p>
             <h2>Clear Google Ads management pricing before we start.</h2>
           </div>
 
-          <div className="ads-pricing-grid">
-            <div className="ads-pricing-card">
+          <div className="yd-pricing-grid">
+            <div className="yd-pricing-card">
               <span>Campaign management</span>
               <strong>Starting from ***/month</strong>
               <p>Monthly charge for planning, setup, optimization, tracking, and campaign reporting.</p>
             </div>
-            <div className="ads-pricing-card">
+            <div className="yd-pricing-card">
               <span>Minimum ad spend</span>
               <strong>***/month</strong>
               <p>Recommended minimum Google Ads budget paid directly for running campaigns.</p>
             </div>
-            <div className="ads-pricing-card ads-pricing-card--highlight">
+            <div className="yd-pricing-card yd-pricing-card--highlight">
               <span>Consultation</span>
               <strong>Book Consultation</strong>
               <p>One-time consultation to review your business, campaign goals, and next steps.</p>
@@ -867,19 +867,19 @@ export function GoogleAdsLanding({ blogs = [] }) {
           </div>
         </section>
 
-        <section id="clients" className="ads-section ads-clients">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section id="clients" className="yd-section yd-clients">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaGoogle />
               Client Work
             </p>
             <h2>Trusted by businesses that want better visibility, leads, and PPC results.</h2>
           </div>
 
-          <div className="ads-client-grid">
+          <div className="yd-client-grid">
             {clients.map((client) => (
-              <div className="ads-client-card" key={client.name} aria-label={client.name}>
-                <div className="ads-client-card__logo">
+              <div className="yd-client-card" key={client.name} aria-label={client.name}>
+                <div className="yd-client-card__logo">
                   <img src={client.image} alt={`${client.name} client logo`} />
                 </div>
               </div>
@@ -887,18 +887,18 @@ export function GoogleAdsLanding({ blogs = [] }) {
           </div>
         </section>
 
-        <section id="process" className="ads-section ads-section--blue">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow ads-eyebrow--light">
+        <section id="process" className="yd-section yd-section--blue">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow yd-eyebrow--light">
               <FaMapMarkerAlt />
               Simple Working Process
             </p>
             <h2>A practical PPC process for Search Ads, tracking, and weekly optimization.</h2>
           </div>
 
-          <div className="ads-process">
+          <div className="yd-process">
             {steps.map((step, index) => (
-              <div className="ads-process__item" key={step}>
+              <div className="yd-process__item" key={step}>
                 <span>{String(index + 1).padStart(2, "0")}</span>
                 <p>{step}</p>
               </div>
@@ -906,18 +906,18 @@ export function GoogleAdsLanding({ blogs = [] }) {
           </div>
         </section>
 
-        <section id="faq" className="ads-section ads-faq">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section id="faq" className="yd-section yd-faq">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaGoogle />
               Google Ads FAQ
             </p>
             <h2>Questions businesses ask before hiring a Google Ads expert in India.</h2>
           </div>
 
-          <div className="ads-faq__list">
+          <div className="yd-faq__list">
             {faqItems.map((item) => (
-              <details className="ads-faq__item" key={item.question}>
+              <details className="yd-faq__item" key={item.question}>
                 <summary>{item.question}</summary>
                 <p>{item.answer}</p>
               </details>
@@ -927,9 +927,9 @@ export function GoogleAdsLanding({ blogs = [] }) {
 
         <HomeBlogsSection blogs={blogs} />
 
-        <section id="contact" className="ads-contact">
-          <div className="ads-contact__copy">
-            <p className="ads-eyebrow">
+        <section id="contact" className="yd-contact">
+          <div className="yd-contact__copy">
+            <p className="yd-eyebrow">
               <FaPhoneAlt />
               Google Ads Consultation
             </p>
@@ -939,7 +939,7 @@ export function GoogleAdsLanding({ blogs = [] }) {
               ad goal. I will help you understand what to fix first and how to
               run your Google Ads more cleanly.
             </p>
-            <div className="ads-contact__quick">
+            <div className="yd-contact__quick">
               <TrackedCallLink href={`tel:${PHONE_NUMBER}`} label="Home Contact Quick Call">
                 {PHONE_NUMBER}
               </TrackedCallLink>
@@ -993,7 +993,7 @@ export function LocationSeoPage({ page, dynamicPages = [] }) {
   ].filter((p) => p.slug !== page.slug);
 
   return (
-    <div className="ads-site">
+    <div className="yd-site">
       <FloatingContactButtons />
       <AdsHeader variant="inner" />
 
@@ -1001,7 +1001,7 @@ export function LocationSeoPage({ page, dynamicPages = [] }) {
         {/* ── Hero Section ── */}
         <section className="location-hero">
           <div>
-            <p className="ads-eyebrow">
+            <p className="yd-eyebrow">
               <FaMapMarkerAlt />
               {serviceName} Expert in {cityName}
             </p>
@@ -1010,16 +1010,16 @@ export function LocationSeoPage({ page, dynamicPages = [] }) {
               {page.hero_subtitle ||
                 `Hire Yash Deliwala for ${serviceName} management in ${cityName}, including Search Ads, PPC campaign setup, Performance Max, conversion tracking, and weekly optimization for better enquiries.`}
             </p>
-            <div className="ads-actions">
+            <div className="yd-actions">
               <TrackedWhatsAppLink
-                className="ads-button ads-button--primary"
+                className="yd-button yd-button--primary"
                 href={WHATSAPP_LINK}
                 label="Location Hero WhatsApp Click"
               >
                 <FaWhatsapp />
                 WhatsApp Yash
               </TrackedWhatsAppLink>
-              <a className="ads-button ads-button--secondary" href="#contact">
+              <a className="yd-button yd-button--secondary" href="#contact">
                 Book Consultation
               </a>
             </div>
@@ -1078,16 +1078,16 @@ export function LocationSeoPage({ page, dynamicPages = [] }) {
         </section>
 
         {/* ── Services Grid ── */}
-        <section className="ads-section location-section">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section className="yd-section location-section">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaGoogle />
               {serviceName} Services in {cityName}
             </p>
             <h2>{serviceName} management for {cityName} businesses that need measurable leads.</h2>
           </div>
 
-          <div className="ads-seo-copy__grid">
+          <div className="yd-seo-copy__grid">
             <div>
               <h3>Google Search Ads in {cityName}</h3>
               <p>
@@ -1116,9 +1116,9 @@ export function LocationSeoPage({ page, dynamicPages = [] }) {
 
         {/* ── Custom In-Depth Content Block (if provided in DB) ── */}
         {page.content && (
-          <section className="ads-section location-custom-content">
-            <div className="ads-section__heading">
-              <p className="ads-eyebrow">
+          <section className="yd-section location-custom-content">
+            <div className="yd-section__heading">
+              <p className="yd-eyebrow">
                 <FaSearchDollar />
                 Strategy &amp; Growth
               </p>
@@ -1134,9 +1134,9 @@ export function LocationSeoPage({ page, dynamicPages = [] }) {
         <GoogleAdsShortsSection cityName={cityName} />
 
         {/* ── Local Campaign Strategy ── */}
-        <section className="ads-section location-section location-section--soft">
+        <section className="yd-section location-section location-section--soft">
           <div className="location-content">
-            <p className="ads-eyebrow">
+            <p className="yd-eyebrow">
               <FaSearchDollar />
               Local Campaign Strategy
             </p>
@@ -1154,18 +1154,18 @@ export function LocationSeoPage({ page, dynamicPages = [] }) {
         </section>
 
         {/* ── Interactive FAQ Section ── */}
-        <section className="ads-section ads-faq">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section className="yd-section yd-faq">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaGoogle />
               {cityName} {serviceName} FAQ
             </p>
             <h2>Questions before hiring a {serviceName} expert in {cityName}.</h2>
           </div>
 
-          <div className="ads-faq__list">
+          <div className="yd-faq__list">
             {faqsToDisplay.map((faq, idx) => (
-              <details className="ads-faq__item" key={idx}>
+              <details className="yd-faq__item" key={idx}>
                 <summary>{faq.question}</summary>
                 <p>{faq.answer}</p>
               </details>
@@ -1174,25 +1174,25 @@ export function LocationSeoPage({ page, dynamicPages = [] }) {
         </section>
 
         {/* ── Internal Link Hub: Also Serving ── */}
-        <section className="ads-section ads-also-serving">
-          <div className="ads-section__heading">
-            <p className="ads-eyebrow">
+        <section className="yd-section yd-also-serving">
+          <div className="yd-section__heading">
+            <p className="yd-eyebrow">
               <FaMapMarkerAlt />
               Also Serving Across India
             </p>
             <h2>{serviceName} expert available in major Indian cities.</h2>
           </div>
-          <div className="ads-also-serving__grid">
-            <a href="/" className="ads-also-serving__card">
+          <div className="yd-also-serving__grid">
+            <a href="/" className="yd-also-serving__card">
               <strong>Google Ads Expert in India</strong>
               <span>India-wide Search Ads &amp; PPC management</span>
             </a>
-            <a href="/google-ads-agency-india" className="ads-also-serving__card">
+            <a href="/google-ads-agency-india" className="yd-also-serving__card">
               <strong>Google Ads Agency in India</strong>
               <span>Agency-style process, transparent reporting</span>
             </a>
             {allLocationLinks.slice(0, 12).map((p) => (
-              <a href={`/${p.slug}`} key={p.slug} className="ads-also-serving__card">
+              <a href={`/${p.slug}`} key={p.slug} className="yd-also-serving__card">
                 <strong>{p.page_name || `${p.service || "Google Ads"} Expert in ${p.city}`}</strong>
                 <span>{p.city}{p.state ? `, ${p.state}` : ""} — Search Ads &amp; Lead Generation</span>
               </a>
@@ -1200,9 +1200,9 @@ export function LocationSeoPage({ page, dynamicPages = [] }) {
           </div>
         </section>
 
-        <section id="contact" className="ads-contact">
-          <div className="ads-contact__copy">
-            <p className="ads-eyebrow">
+        <section id="contact" className="yd-contact">
+          <div className="yd-contact__copy">
+            <p className="yd-eyebrow">
               <FaPhoneAlt />
               Google Ads Consultation in {page.city}
             </p>
@@ -1211,7 +1211,7 @@ export function LocationSeoPage({ page, dynamicPages = [] }) {
               Share your business, service area, budget, and current campaign
               goal. I will help you understand what needs to be fixed first.
             </p>
-            <div className="ads-contact__quick">
+            <div className="yd-contact__quick">
               <a href={`tel:${PHONE_NUMBER}`}>{PHONE_NUMBER}</a>
               <a href="mailto:yashdeliwala10@gmail.com">yashdeliwala10@gmail.com</a>
             </div>
@@ -1230,9 +1230,9 @@ function HomeBlogsSection({ blogs }) {
   if (!isSupabaseConfigured || blogs.length === 0) return null;
 
   return (
-    <section id="blog" className="ads-section ads-home-blog">
-      <div className="ads-section__heading">
-        <p className="ads-eyebrow">
+    <section id="blog" className="yd-section yd-home-blog">
+      <div className="yd-section__heading">
+        <p className="yd-eyebrow">
           <FaGoogle />
           Latest Blogs
         </p>
@@ -1245,8 +1245,8 @@ function HomeBlogsSection({ blogs }) {
         ))}
       </div>
 
-      <div className="ads-home-blog__action">
-        <a className="ads-button ads-button--secondary" href="/blogs">View All Blogs</a>
+      <div className="yd-home-blog__action">
+        <a className="yd-button yd-button--secondary" href="/blogs">View All Blogs</a>
       </div>
     </section>
   );
