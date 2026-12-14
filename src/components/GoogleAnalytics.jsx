@@ -1,11 +1,21 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Script from "next/script";
 
 export default function GoogleAnalytics() {
+  const [mounted, setMounted] = useState(false);
   const gaId = process.env.NEXT_PUBLIC_GA_ID || "G-FX8KY99KSZ";
   const googleAdsId = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || "AW-8458131593";
   const gtmId = process.env.NEXT_PUBLIC_GTM_ID || "GTM-PMD4SPD5";
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  // Defer third-party analytics injection until after React hydration completes
+  // so adblockers or privacy extensions can never interfere with hydration.
+  if (!mounted) return null;
 
   return (
     <>

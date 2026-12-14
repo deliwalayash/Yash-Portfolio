@@ -163,29 +163,34 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={sora.className} suppressHydrationWarning>
-        {/* Google Tag Manager (noscript) */}
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-PMD4SPD5"
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
+        <div id="app-root" suppressHydrationWarning>
+          <AppErrorBoundary>
+            {children}
+            <AppErrorBoundary fallback={null}>
+              <FloatingCornerVideo />
+            </AppErrorBoundary>
+            <AppErrorBoundary fallback={null}>
+              <GoogleAnalytics />
+            </AppErrorBoundary>
+          </AppErrorBoundary>
+          <script
+            type="application/ld+json"
+            suppressHydrationWarning
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
           />
-        </noscript>
-        {/* End Google Tag Manager (noscript) */}
-        <GoogleAnalytics />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteNavigationSchema) }}
-        />
-        <AppErrorBoundary>{children}</AppErrorBoundary>
-        <AppErrorBoundary fallback={null}>
-          <FloatingCornerVideo />
-        </AppErrorBoundary>
+          <script
+            type="application/ld+json"
+            suppressHydrationWarning
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(siteNavigationSchema) }}
+          />
+          <noscript
+            suppressHydrationWarning
+            dangerouslySetInnerHTML={{
+              __html:
+                '<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PMD4SPD5" height="0" width="0" style="display:none;visibility:hidden"></iframe>',
+            }}
+          />
+        </div>
       </body>
     </html>
   );

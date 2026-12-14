@@ -31,9 +31,12 @@ const nextConfig = {
     ];
   },
   async headers() {
+    if (process.env.NODE_ENV !== "production") {
+      return [];
+    }
     return [
       {
-        source: "/:all*(svg|jpg|png|webp|avif|gif|ico|woff|woff2|ttf|css|js)",
+        source: "/clients/:all*(svg|jpg|jpeg|png|webp|avif|gif|ico)",
         headers: [
           {
             key: "Cache-Control",
