@@ -93,18 +93,18 @@ export default function LeadsPage() {
 
   useEffect(() => {
     if (typeof window !== "undefined") {
-      const cached = localStorage.getItem("leads_data");
-      if (cached) {
-        try {
+      try {
+        const cached = localStorage.getItem("leads_data");
+        if (cached) {
           const parsed = JSON.parse(cached);
           setLeadsData({
             clients: parsed.clients || [],
             suppliers: parsed.suppliers || [],
             influencers: parsed.influencers || [],
           });
-        } catch (e) {
-          console.error("Failed to parse cached leads:", e);
         }
+      } catch (e) {
+        console.error("Failed to read cached leads:", e);
       }
     }
 
@@ -143,7 +143,11 @@ export default function LeadsPage() {
       };
       setLeadsData(newLeads);
       if (typeof window !== "undefined") {
-        localStorage.setItem("leads_data", JSON.stringify(newLeads));
+        try {
+          localStorage.setItem("leads_data", JSON.stringify(newLeads));
+        } catch {
+          // Ignore storage quota or blocked storage errors
+        }
       }
     } catch (err) {
       setLeadsError(err.message);
@@ -204,7 +208,11 @@ export default function LeadsPage() {
     setLastSaved(null);
     setLeadsData({ clients: [], suppliers: [], influencers: [] });
     if (typeof window !== "undefined") {
-      localStorage.removeItem("leads_data");
+      try {
+        localStorage.removeItem("leads_data");
+      } catch {
+        // Ignore blocked storage errors
+      }
     }
   };
 

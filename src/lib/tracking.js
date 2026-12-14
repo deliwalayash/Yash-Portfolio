@@ -1,7 +1,8 @@
 // Centralized Tracking Helper for GA4, DataLayer, and Google Ads Conversions
 
 export function trackConversionEvent(eventName, eventParams = {}) {
-  if (typeof window !== "undefined") {
+  if (typeof window === "undefined") return;
+  try {
     if (typeof window.gtag === "function") {
       window.gtag("event", eventName, eventParams);
     }
@@ -11,11 +12,14 @@ export function trackConversionEvent(eventName, eventParams = {}) {
         ...eventParams,
       });
     }
+  } catch {
+    // Ignore errors when tracking scripts are blocked by browser extensions
   }
 }
 
 export function trackGoogleAdsConversion(sendTo, value = 1.0, currency = "INR") {
-  if (typeof window !== "undefined") {
+  if (typeof window === "undefined") return;
+  try {
     if (typeof window.gtag === "function") {
       window.gtag("event", "conversion", {
         send_to: sendTo,
@@ -31,7 +35,8 @@ export function trackGoogleAdsConversion(sendTo, value = 1.0, currency = "INR") 
         currency: currency,
       });
     }
-    console.log(`[Google Ads Conversion Fired]: send_to=${sendTo}`);
+  } catch {
+    // Ignore errors when tracking scripts are blocked by browser extensions
   }
 }
 

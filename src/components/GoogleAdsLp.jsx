@@ -103,18 +103,21 @@ const LP_FAQS = [
 // Helper function to track GA4 / Google Ads conversion events cleanly
 function trackConversionEvent(eventName, eventParams = {}) {
   if (typeof window !== "undefined") {
-    // 1. GA4 / Google Ads gtag push
-    if (typeof window.gtag === "function") {
-      window.gtag("event", eventName, eventParams);
+    try {
+      // 1. GA4 / Google Ads gtag push
+      if (typeof window.gtag === "function") {
+        window.gtag("event", eventName, eventParams);
+      }
+      // 2. GTM / Custom dataLayer push
+      if (Array.isArray(window.dataLayer)) {
+        window.dataLayer.push({
+          event: eventName,
+          ...eventParams,
+        });
+      }
+    } catch {
+      // Ignore errors when tracking scripts are blocked by browser extensions
     }
-    // 2. GTM / Custom dataLayer push
-    if (Array.isArray(window.dataLayer)) {
-      window.dataLayer.push({
-        event: eventName,
-        ...eventParams,
-      });
-    }
-    console.log(`[Conversion Event Tracked]: ${eventName}`, eventParams);
   }
 }
 

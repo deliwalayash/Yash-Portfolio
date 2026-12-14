@@ -12,18 +12,22 @@ export default function HomeContactForm({ placeholderMessage }) {
     setError("");
 
     if (typeof window !== "undefined") {
-      if (typeof window.gtag === "function") {
-        window.gtag("event", "home_form_submit", {
-          event_category: "Lead Generation",
-          event_label: "Home Page Contact Form Submission",
-        });
-      }
-      if (Array.isArray(window.dataLayer)) {
-        window.dataLayer.push({
-          event: "home_form_submit",
-          event_category: "Lead Generation",
-          event_label: "Home Page Contact Form Submission",
-        });
+      try {
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "home_form_submit", {
+            event_category: "Lead Generation",
+            event_label: "Home Page Contact Form Submission",
+          });
+        }
+        if (Array.isArray(window.dataLayer)) {
+          window.dataLayer.push({
+            event: "home_form_submit",
+            event_category: "Lead Generation",
+            event_label: "Home Page Contact Form Submission",
+          });
+        }
+      } catch {
+        // Ignore errors when tracking scripts are blocked by browser extensions
       }
     }
 

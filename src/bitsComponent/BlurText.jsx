@@ -36,17 +36,28 @@ const BlurText = ({
 
     useEffect(() => {
         if (!ref.current) return;
+        if (typeof IntersectionObserver === 'undefined') {
+            setInView(true);
+            return;
+        }
+        const fallbackTimer = setTimeout(() => {
+            setInView(true);
+        }, 1200);
         const observer = new IntersectionObserver(
             ([entry]) => {
                 if (entry.isIntersecting) {
                     setInView(true);
-                    observer.unobserve(ref.current);
+                    clearTimeout(fallbackTimer);
+                    if (ref.current) observer.unobserve(ref.current);
                 }
             },
             { threshold, rootMargin }
         );
         observer.observe(ref.current);
-        return () => observer.disconnect();
+        return () => {
+            clearTimeout(fallbackTimer);
+            observer.disconnect();
+        };
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [threshold, rootMargin]);
 

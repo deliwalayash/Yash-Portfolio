@@ -36,13 +36,16 @@ export default function FloatingCornerVideo() {
 
   // Lock background scroll when modal is maximized
   useEffect(() => {
+    if (typeof document === "undefined" || !document.body) return;
     if (isMaximized) {
       document.body.style.overflow = "hidden";
-    } else {
+    } else if (document.body.style.overflow === "hidden") {
       document.body.style.overflow = "";
     }
     return () => {
-      document.body.style.overflow = "";
+      if (typeof document !== "undefined" && document.body && document.body.style.overflow === "hidden") {
+        document.body.style.overflow = "";
+      }
     };
   }, [isMaximized]);
 

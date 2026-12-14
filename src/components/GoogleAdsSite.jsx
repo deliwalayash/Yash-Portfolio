@@ -666,7 +666,7 @@ export function AdsFooter({ locationLabel = "Surat, Gujarat" }) {
           </div>
 
           <div className="site-footer__copyright-row" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "12px", color: "#64748b", fontSize: "13px", fontWeight: "500" }}>
-            <p style={{ margin: 0 }}>© {year} Yash Deliwala — Google Ads Expert in India. All rights reserved.</p>
+            <p style={{ margin: 0 }} suppressHydrationWarning>© {year} Yash Deliwala — Google Ads Expert in India. All rights reserved.</p>
             <p className="site-footer__made-with" style={{ margin: 0, display: "flex", alignItems: "center", gap: "5px" }}>
               Made with <FaHeart className="site-footer__heart-icon" style={{ color: "var(--ads-blue)" }} /> for Indian Businesses
             </p>

@@ -37,30 +37,33 @@ export function trackConversion(conversionType, redirectUrl) {
   };
 
   // 1. Google Ads Conversion Event
-  if (typeof window.gtag === "function") {
-    if (conversionLabel) {
-      const sendTo = `${GOOGLE_ADS_ID}/${conversionLabel}`;
-      console.log(`[Google Ads Conversion Tracked]: ${sendTo}`);
-      window.gtag("event", "conversion", {
-        send_to: sendTo,
-        event_callback: redirectUrl ? handleCallback : undefined,
+  try {
+    if (typeof window.gtag === "function") {
+      if (conversionLabel) {
+        const sendTo = `${GOOGLE_ADS_ID}/${conversionLabel}`;
+        window.gtag("event", "conversion", {
+          send_to: sendTo,
+          event_callback: redirectUrl ? handleCallback : undefined,
+        });
+      }
+
+      // 2. GA4 Custom Event
+      window.gtag("event", ga4EventName, {
+        event_category: "Lead Generation",
+        event_label: conversionType,
       });
     }
 
-    // 2. GA4 Custom Event
-    window.gtag("event", ga4EventName, {
-      event_category: "Lead Generation",
-      event_label: conversionType,
-    });
-  }
-
-  // 3. Fallback dataLayer push for GTM
-  if (Array.isArray(window.dataLayer)) {
-    window.dataLayer.push({
-      event: ga4EventName,
-      conversion_type: conversionType,
-      google_ads_label: conversionLabel,
-    });
+    // 3. Fallback dataLayer push for GTM
+    if (Array.isArray(window.dataLayer)) {
+      window.dataLayer.push({
+        event: ga4EventName,
+        conversion_type: conversionType,
+        google_ads_label: conversionLabel,
+      });
+    }
+  } catch {
+    // Ignore errors when tracking scripts are blocked by browser extensions
   }
 
   // Fallback timeout redirect if callback doesn't execute in 500ms

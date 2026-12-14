@@ -13,6 +13,7 @@ export default function CertificateModal({ isOpen, onClose }) {
   }, []);
 
   useEffect(() => {
+    if (typeof document === "undefined" || !document.body) return;
     if (isOpen) {
       // Trigger smooth spring animation
       requestAnimationFrame(() => setAnimateIn(true));
@@ -27,7 +28,9 @@ export default function CertificateModal({ isOpen, onClose }) {
       document.addEventListener("keydown", handleKeyDown);
 
       return () => {
-        document.body.style.overflow = originalOverflow;
+        if (document.body) {
+          document.body.style.overflow = originalOverflow;
+        }
         document.removeEventListener("keydown", handleKeyDown);
       };
     } else {
@@ -35,7 +38,7 @@ export default function CertificateModal({ isOpen, onClose }) {
     }
   }, [isOpen, onClose]);
 
-  if (!mounted || !isOpen) return null;
+  if (!mounted || !isOpen || typeof document === "undefined" || !document.body) return null;
 
   const modalContent = (
     <div
